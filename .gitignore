@@ -1,0 +1,11 @@
+# Ignore the large dataset
+complaints.csv
+
+# Ignore saved models
+*.pkl
+
+# Ignore Python's virtual environment folder
+venv/
+
+# Ignore Python cache files
+__pycache__/
